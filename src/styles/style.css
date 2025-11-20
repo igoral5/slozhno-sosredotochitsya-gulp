@@ -44,7 +44,7 @@
 }
 
 .header__theme-menu-button:hover {
-  border: 1px solid rgb(from var(--accent-text-color) r g b / 40%);
+  border: 1px solid rgb(from var(--accent-text-color) r g b / 0.4);
 }
 
 .header__theme-menu-button:focus {
@@ -96,7 +96,7 @@
 
 .decorated-zone::after,
 .decorated-zone::before {
-  content: "";
+  content: '';
   position: absolute;
   block-size: 25px;
   inline-size: 25px;
@@ -126,7 +126,7 @@
 }
 
 .header__decoration::after {
-  content: "";
+  content: '';
   position: absolute;
   block-size: 0.5em;
   inline-size: 0.5em;
@@ -265,6 +265,7 @@
 }
 
 @media (width < 1024px) {
+
   .header {
     grid-template-rows: 5fr 1fr 5fr;
   }
@@ -300,6 +301,7 @@
 }
 
 @media (width < 768px) {
+
   :root {
     --padding: 10px;
     --hf-margin: 40px;
